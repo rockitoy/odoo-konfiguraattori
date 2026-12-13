@@ -1,4 +1,4 @@
-**Status: Beta** – tested in a demo environment, not yet in customer production.
+This module is open source and under active development.
 
 Extends *mrp_bom_attribute_match* (not modified): an attribute-matched BoM line can list
 several **component families** (product templates). For each produced variant the first

@@ -1,4 +1,4 @@
-**Status: Beta** – tested in a demo environment, not yet in customer production.
+This module is open source and under active development.
 
 Small extension of OCA *mrp_bom_attribute_match* (not modified; shipped in this
 repository as a vendored Odoo 20 copy, see `VENDORED.md`).

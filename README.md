@@ -1,7 +1,7 @@
 # odoo-konfiguraattori – variant BoMs for configurable products (Odoo 20 Community)
 
-> **Status: Beta** – tested in a demo environment, not yet in customer production.
-> **Tila: Beta** – testattu demoympäristössä, ei vielä asiakastuotannossa.
+> **The modules are open source and under active development.**
+> **Moduulit ovat avointa lähdekoodia ja aktiivisessa kehityksessä.**
 
 Modules by [RockIT Oy](https://rockit.fi) for configurable products in Odoo 20 Community
 Edition: one bill of materials for a whole product family, where each line picks the
@@ -48,7 +48,7 @@ vendored OCA module keeps its original authors and copyright notices.
 
 ## Status and support
 
-Beta: automated tests, used in the plm.rockit.fi demo, not yet in customer production.
+The modules are open source and under active development.
 Test in a copy of your database first. Issues and pull requests are welcome.
 Implementation and support: RockIT Oy, Tampere, Finland – <https://rockit.fi>,
 mikko.salmela@rockit.fi.
@@ -57,7 +57,7 @@ mikko.salmela@rockit.fi.
 
 ## Suomeksi
 
-> **Beta – testattu demoympäristössä, ei vielä asiakastuotannossa.**
+> **Moduulit ovat avointa lähdekoodia ja aktiivisessa kehityksessä.**
 
 Tuotekonfiguraattorin perusosat Odoo 20 Community -versioon: yksi osaluettelo koko
 tuoteperheelle. Jokainen rivi valitsee oikean komponenttivariantin tai komponenttiperheen
